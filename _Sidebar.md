@@ -1,0 +1,1 @@
+![](/Valexr/Slidy/raw/master/Slidy.png)
